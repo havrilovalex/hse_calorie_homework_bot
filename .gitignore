@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.pytest_cache/
+.env
+.cursor/
+*.pyc
+ИИ_Пр_2.ipynb
