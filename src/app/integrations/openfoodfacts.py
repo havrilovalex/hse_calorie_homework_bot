@@ -7,7 +7,7 @@ class OpenFoodFactsClient:
 
     async def search(self, product_name: str) -> tuple[str, float] | None:
         params = {"action": "process", "search_terms": product_name, "json": "true"}
-        async with httpx.AsyncClient(timeout=10.0) as client:
+        async with httpx.AsyncClient(timeout=30.0) as client:
             response = await client.get(self._base_url, params=params)
         if response.status_code != 200:
             return None
